@@ -6,5 +6,5 @@ Path planning simulation for a four-wheeled robot, in Python.
 - [x] Cell check with boundary tests
 - [x] Neighbors
 - [x] Dijkstra
-- [ ] A*
+- [x] A*
 - [ ] D* Lite and path following
