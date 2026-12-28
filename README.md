@@ -4,6 +4,7 @@ Path planning simulation for a four-wheeled robot, in Python.
 ## Progress
 - [x] Grid map with start and goal
 - [x] Cell check with boundary tests
-- [X] Neighbors
-- [ ] Dijkstra and A*
+- [x] Neighbors
+- [x] Dijkstra
+- [ ] A*
 - [ ] D* Lite and path following
