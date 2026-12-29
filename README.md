@@ -8,7 +8,7 @@ Path planning simulation for a four-wheeled robot, in Python.
 - [x] Dijkstra
 - [x] A*
 - [x] Line of sight
-- [ ] Theta*
+- [x] Theta*
 - [ ] Obstacle inflation
 - [ ] Simulated LiDAR and replanning
 
